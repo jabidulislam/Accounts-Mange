@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Configure Primary and Secondary Branding colors -->
+        <item name="colorPrimary">#1E3C72</item>
+        <item name="colorSecondary">#2E7D32</item>
+        <item name="android:statusBarColor">#1E3C72</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m" xmlns:tools="http://schemas.android.com/tools">false</item>
+    </style>
+</resources>

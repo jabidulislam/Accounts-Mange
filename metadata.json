@@ -1,0 +1,6 @@
+{
+  "name": "হিসাব খাতা",
+  "description": "একটি সম্পূর্ণ ফ্রি এবং অফলাইন হিসাব খাতা অ্যাপ্লিকেশন যা আপনার দৈনন্দিন আয়-ব্যয়ের হিসাব রাখতে সাহায্য করবে।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

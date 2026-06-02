@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="ড্যাশবোর্ড" />
+    <item
+        android:id="@+id/nav_ledger"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="হিসাব খাতা" />
+    <item
+        android:id="@+id/nav_stats"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="বিশ্লেষণ" />
+</menu>
